@@ -3,66 +3,21 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>malokty ❤️</title>
+<title>ملوكتي ❤️</title>
 <style>
-*{box-sizing:border-box;font-family:Tahoma,Arial}
-body{margin:0;min-height:100vh;background:#fdeef2;color:#7a2e4a;text-align:center}
-.screen{display:none;padding:45px 20px;max-width:520px;margin:auto}
-#lock{display:block}
-h1{line-height:1.7}
-.heart{font-size:70px;margin:20px}
-input{width:85%;padding:16px;border:2px solid #f3a8bc;border-radius:30px;text-align:center;font-size:19px;outline:none}
-button{margin-top:20px;padding:14px 38px;border:0;border-radius:30px;background:#e75480;color:#fff;font-size:18px;cursor:pointer}
-.card{background:#fff;border-radius:22px;padding:28px 22px;box-shadow:0 8px 25px rgba(0,0,0,.08);line-height:2;font-size:19px}
-.photo{background:#fff;padding:12px 12px 8px;margin:28px auto;max-width:330px;box-shadow:0 8px 22px rgba(0,0,0,.13)}
-.photo:nth-child(odd){transform:rotate(-2deg)}
-.photo:nth-child(even){transform:rotate(2deg)}
-.photo img{width:100%;display:block;border-radius:6px}
-.photo p{margin:10px 0 4px;font-size:17px}
-.envelope{font-size:110px;cursor:pointer;margin:35px}
-#letter{display:none}
+body{font-family:sans-serif;background:#fff0f5;text-align:center;margin:0;padding:20px}
+h1{color:#d6336c}
+img{width:90%;max-width:400px;border-radius:20px;margin-top:25px;box-shadow:0 5px 15px #0003}
+p{font-size:20px;color:#333}
 </style>
 </head>
 <body>
-<div class="screen" id="lock">
-<h1>الموقع ده معمول<br>لـ malokty بس 👑❤️</h1>
-<div class="heart">❤️</div>
-<input id="pass" placeholder="اكتبي الباسورد">
-<br>
-<button onclick="openSite()">افتحي</button>
-<p id="err"></p>
-</div>
-<div class="screen" id="welcome">
-<h1>أهلًا يا malokty ❤️</h1>
-<div class="card">عملتلك المكان الصغير ده عشان أقولك<br>إنك أحلى حاجة حصلت في حياتي،<br>وكل يوم معاكي بيبقى أحلى من اللي قبله.</div>
-<button onclick="show('gallery')">شوفي الصور 📸</button>
-</div>
-<div class="screen" id="gallery">
-<h1>ذكرياتنا ❤️</h1>
-<div class="photo"><img src="1.jpg"><p>أحلى ضحكة في الدنيا</p></div>
-<div class="photo"><img src="2.jpg"><p>يوم ما يتنسيش</p></div>
-<div class="photo"><img src="3.jpg"><p>انتي كل حاجه حلوه فدنيتي</p></div>
-<div class="photo"><img src="4.jpg"><p>عيونك حلوه اووي</p></div>
-<div class="photo"><img src="5.jpg"><p>سعادتي كلها فيكي</p></div>
-<div class="photo"><img src="6.jpg"><p>مفيش غيرك ❤️ 🌍</p></div>
-<button onclick="show('final')">لسه في حاجة أخيرة 💌</button>
-</div>
-<div class="screen" id="final">
-<h1>دوسي على الظرف</h1>
-<div class="envelope" onclick="openLetter()">💌</div>
-<div class="card" id="letter">من بين كل النجوم اخترتك انتي ❤️<br>ومش عايز من الدنيا غيرك،<br>كل سنة وانتي معايا يا malokty 👑</div>
-</div>
-<script>
-function openSite(){
- if(document.getElementById("pass").value.trim()==="21/5/2007"){show("welcome");}
- else{document.getElementById("err").textContent="الباسورد غلط، جربي تاني ❤️";}
-}
-function show(id){
- document.querySelectorAll(".screen").forEach(s=>s.style.display="none");
- document.getElementById(id).style.display="block";
- window.scrollTo(0,0);
-}
-function openLetter(){document.getElementById("letter").style.display="block";}
-</script>
+<h1>ملوكتي ❤️👑</h1>
+<img src="IMG-20251116-WA0007.jpg"><p>أجمل ضحكة في الدنيا ❤️</p>
+<img src="IMG-20251116-WA0009.jpg"><p>عيونك دي حكاية لوحدها ✨</p>
+<img src="IMG-20261224-WA0002.jpg"><p>ضحكتك بتنور يومي ☀️</p>
+<img src="IMG_2025105_06%20105.jpg"><p>ملوكتي وقلبي كله ليكي 👑</p>
+<img src="IMG_2025105_061617.jpg"><p>وجودك أحلى حاجة حصلتلي 💖</p>
+<img src="IMG_2026225_143114.jpg"><p>بحبك النهاردة وبكرة وكل يوم ∞</p>
 </body>
 </html>
