@@ -2,22 +2,87 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ملوكتي ❤️</title>
 <style>
-body{font-family:sans-serif;background:#fff0f5;text-align:center;margin:0;padding:20px}
-h1{color:#d6336c}
-img{width:90%;max-width:400px;border-radius:20px;margin-top:25px;box-shadow:0 5px 15px #0003}
-p{font-size:20px;color:#333}
+*{box-sizing:border-box}body{margin:0;background:#16050d;color:#ffd7e6;font-family:sans-serif;text-align:center;overflow-x:hidden}
+.heart{position:fixed;bottom:-30px;color:#ff4d7e;opacity:.7;animation:up linear infinite;z-index:0}
+@keyframes up{to{transform:translateY(-110vh) rotate(40deg);opacity:0}}
+.wrap{position:relative;z-index:1;max-width:520px;margin:auto;padding:25px 18px 60px}
+.card{background:#ffffff10;border:1px solid #ff4d7e55;border-radius:28px;padding:30px 22px;margin:25px 0;box-shadow:0 0 35px #ff2e6333}
+h1{font-size:58px;color:#ff7aa2;text-shadow:0 0 25px #ff2e63;margin:10px}
+h2{color:#ffcf87;font-size:34px}
+p{font-size:21px;line-height:2}
+input{width:100%;padding:17px;border-radius:18px;border:2px solid #ff4d7e;background:#0008;color:#fff;font-size:20px;text-align:center}
+button{width:100%;padding:17px;border:0;border-radius:18px;background:linear-gradient(90deg,#ff2e63,#ff7aa2);color:#fff;font-size:22px;margin-top:16px}
+img{width:100%;border-radius:22px;margin-top:18px}
+.cap{color:#ffcf87;font-size:20px}
+#site,#final{display:none}
+.big{font-size:75px}
 </style>
 </head>
 <body>
-<h1>ملوكتي ❤️👑</h1>
-<img src="IMG-20251116-WA0007.jpg"><p>أجمل ضحكة في الدنيا ❤️</p>
-<img src="IMG-20251116-WA0009.jpg"><p>عيونك دي حكاية لوحدها ✨</p>
-<img src="IMG-20261224-WA0002.jpg"><p>ضحكتك بتنور يومي ☀️</p>
-<img src="Screenshot_2026-12-26-01-38-54-795_com.miui.gallery.jpg"><p>ملوكتي وقلبي كله ليكي 👑</p>
-<img src="Screenshot_2026-12-26-01-38-59-913_com.miui.gallery.jpg"><p>وجودك أحلى حاجة حصلتلي 💖</p>
-<img src="Screenshot_2026-12-26-01-39-06-077_com.miui.gallery.jpg"><p>بحبك النهاردة وبكرة وكل يوم ∞</p>
+<div class="wrap">
+<div id="lock" class="card">
+<div class="big">❤️</div>
+<p>هدية خاصة جدًا إلى</p>
+<h1>ملوكتي</h1>
+<p>هذا المكان الصغير صُنع خصيصًا لكِ.. اكتبي كلمة السر لفتح ذكرياتنا ❤️</p>
+<input id="pass" type="password" placeholder="اكتبي كلمة السر هنا...">
+<button onclick="openSite()">دخول ✨</button>
+<p id="err"></p>
+</div>
+
+<div id="site">
+<p>✨ أجمل ما في حياتي ✨</p>
+<h1>❤️ ملوكتي</h1>
+<div class="card">
+<h2>إلى ملوكتي..</h2>
+<p>يا ملوكتي.. منذ أن دخلتِ حياتي وأصبح لكل يوم معنى أجمل، ولكل لحظة طعم مختلف.<br>
+وجودك بجانبي هو أجمل هدية رزقني الله بها، وابتسامتك هي النور الذي يضيء أيامي.<br>
+صنعتُ لكِ هذا المكان الصغير ليحفظ بعضًا من أجمل ذكرياتنا معًا ❤️</p>
+</div>
+
+<p>تصفحي ذكرياتنا ⌄</p>
+<h2>معرض ذكرياتنا</h2>
+<p>اضغطي على أي صورة لعرضها بالحجم الكامل ✨</p>
+
+<div class="card"><img src="IMG-20251116-WA0007.jpg" onclick="window.open(this.src)"><p class="cap">أجمل بداية لكل حكاية حلوة ❤️</p></div>
+<div class="card"><img src="IMG-20251116-WA0009.jpg" onclick="window.open(this.src)"><p class="cap">ضحكتك التي تسرق قلبي كل مرة ✨</p></div>
+<div class="card"><img src="IMG-20261224-WA0002.jpg" onclick="window.open(this.src)"><p class="cap">لحظة تمنيت أن يتوقف عندها الزمن 🌹</p></div>
+
+<p>وقبل أن نختم...</p>
+<h2>رسالة أخيرة لقلبك</h2>
+<div class="card" onclick="document.getElementById('final').style.display='block'">
+<div class="big">💌</div>
+<p>اضغطي لفتح الرسالة الأخيرة</p>
+<p>رسالة مختومة بكل الحب</p>
+</div>
+
+<div id="final" class="card">
+<h2>رسالة أخيرة لقلبك</h2>
+<p>مهما مرت الأيام والسنين، ستبقين دائمًا أجمل فرحة في قلبي وأقرب إنسانة إلى روحي.<br>
+أعدك أن أبقى بجانبك في كل خطوة، نضحك معًا ونصنع ذكريات لا تنتهي.<br>
+أحبك أكثر مما تستطيع الكلمات وصفه يا ملوكتي ❤️✨</p>
+<p>بكل حب.. دائمًا وأبدًا ❤️</p>
+</div>
+<p>صُنع بكل حب خصيصًا إلى ملوكتي ❤️</p>
+</div>
+</div>
+<script>
+function openSite(){
+let v=document.getElementById('pass').value.replace(/[^0-9]/g,'');
+if(v=='2152007'||v=='21052007'){
+document.getElementById('lock').style.display='none';
+document.getElementById('site').style.display='block';
+}else{document.getElementById('err').innerText='كلمة السر غلط يا ملوكتي ❤️ جربي تاريخ ميلادك';}
+}
+for(let i=0;i<28;i++){
+let h=document.createElement('div');h.className='heart';h.innerText='❤️';
+h.style.left=Math.random()*100+'vw';h.style.fontSize=(12+Math.random()*22)+'px';
+h.style.animationDuration=(6+Math.random()*8)+'s';h.style.animationDelay=(-Math.random()*10)+'s';
+document.body.appendChild(h);
+}
+</script>
 </body>
 </html>
